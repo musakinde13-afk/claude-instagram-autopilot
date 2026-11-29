@@ -1,0 +1,22 @@
+{
+  "name": "claude-instagram-autopilot",
+  "version": "1.0.0",
+  "description": "Playwright tests for claude-instagram-autopilot",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musakinde13-afk/claude-instagram-autopilot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/musakinde13-afk/claude-instagram-autopilot/issues"
+  },
+  "homepage": "https://github.com/musakinde13-afk/claude-instagram-autopilot#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
